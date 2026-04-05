@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/investment-tracker/static/css/main.a0f22b5c.css",
+    "main.js": "/investment-tracker/static/js/main.2c190935.js",
+    "index.html": "/investment-tracker/index.html",
+    "main.a0f22b5c.css.map": "/investment-tracker/static/css/main.a0f22b5c.css.map",
+    "main.2c190935.js.map": "/investment-tracker/static/js/main.2c190935.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a0f22b5c.css",
+    "static/js/main.2c190935.js"
+  ]
+}
