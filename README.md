@@ -1,70 +1,100 @@
-# Getting Started with Create React App
+# 📈 Simple Investment Tracker (React)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Простое веб-приложение для отслеживания инвестиционного портфеля.  
+Проект реализован на React с использованием базовых хуков и клиентского хранения данных.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Демо
 
-### `npm start`
+👉 https://dias-frontend.github.io/investment-tracker/
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 📌 Функционал
 
-### `npm test`
+- Добавление активов  
+- Удаление активов  
+- Подсчёт общей суммы портфеля  
+- Валидация пользовательского ввода  
+- Обработка Enter для быстрого добавления  
+- Очистка пробелов (trim)  
+- Отображение пустого состояния  
+- Сохранение данных (LocalStorage)  
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🛠 Технологии
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+React (Functional Components)  
+JavaScript (ES6+)  
+HTML5  
+CSS3  
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 📂 Структура проекта
 
-### `npm run eject`
+src/  
+├── App.js  
+├── App.css  
+├── index.js  
+├── index.css  
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🖥️ Как запустить
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Склонируй проект:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+git clone https://github.com/dias-frontend/investment-tracker.git
 
-## Learn More
+Перейди в папку:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+cd investment-tracker
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Установи зависимости:
 
-### Code Splitting
+npm install
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Запусти проект:
 
-### Analyzing the Bundle Size
+npm start
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## 🎯 Как пользоваться
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+- Введи название актива  
+- Введи сумму  
+- Нажми "Add" или Enter  
+- Удали актив при необходимости  
+- Смотри общий баланс  
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 🧠 Как работает
 
-### Deployment
+- Используется useState для управления состоянием  
+- useEffect сохраняет данные в localStorage  
+- Список активов обновляется при каждом изменении  
+- Сумма считается через reduce()  
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+---
 
-### `npm run build` fails to minify
+## 🔮 Возможные улучшения
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Подключение API (цены акций/крипты)  
+- Графики (Chart.js / Recharts)  
+- Категории активов  
+- Сортировка  
+- Авторизация  
+- Backend интеграция  
+
+---
+
+## 👨‍💻 Автор
+
+Frontend Developer (Intern)
+
+---
